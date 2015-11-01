@@ -1,6 +1,6 @@
 # template
 ## image
-
+![template](https://github.com/hotmilk-open-hack-u/pittan/wiki/img/template.png)
 
 ## header
 ```
